@@ -1,8 +1,11 @@
 **# Welcome to the VARpedia Journal!**
 
 ## Designing Stage:
+### Sep 20, 2019
+Initial Design using hand-drawn UI Screen diagrams
 
-
+### Sep 21, 2019
+Decide to use MVC model and scenebuider for development
 
 ## Developing Stage:
 
