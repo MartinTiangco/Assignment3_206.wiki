@@ -17,7 +17,7 @@ Designed the Home Screen and the Add Audio Screen
 Finalise (Home)/(Add Audio)/(Image Selection) Screen layout
 
 ### Oct 4, 2019
-Designing special features:
+Designing special features:\n
 Quiz, theme selection and help functionality
 
 ### Oct 13, 2019 
