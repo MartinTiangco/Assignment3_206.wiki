@@ -98,6 +98,7 @@ Fixing minor bug on Add audio/Background Music/Image Selection Screen
 ### Oct 25, 2019
 Added more icons for buttons (e.g. search icon) and added images (e.g. trophy/medal)
 Added better documentation on multiple classes
+Added the Roboto font
 
 ### Oct 27, 2019
 Unused imports, methods and variables removed from code
