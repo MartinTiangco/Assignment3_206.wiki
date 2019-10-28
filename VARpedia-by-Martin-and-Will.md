@@ -8,9 +8,14 @@ Initial Design using hand-drawn UI Screen diagrams
 Decide to use MVC model and SceneBuilder for development
 
 ### Sep 30, 2019
-Finalise (Home)/(Add Audio)/(Image Selection) Screen layouts
+Finalise (Home)/(Add Audio)/(Image Selection) Screen layout
 
 ### Oct 4, 2019
+Designing special features:
+Quiz, theme selection and help functionality
+
+### Oct 13, 2019 
+Finalise (Quiz)/(Background Music)/(Settings) Screen layout
 
 ## Development Stage:
 ### Sep 21, 2019
@@ -39,8 +44,7 @@ Decide to add special features:
 Background music, Dynamic theme options and Help button
 
 ### Oct 25, 2019
-
-
+Decide on questions to be tested for different quiz difficulties
 
 ## Implementation Stage:
 ### Sep 22, 2019
