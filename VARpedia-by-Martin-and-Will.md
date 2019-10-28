@@ -116,6 +116,8 @@ Beta version user experience gathered from fellow students
 
 ### Oct 25, 2019
 Final feedback gathered from test users
+Final navigation diagram:
+![](https://scontent.fakl5-1.fna.fbcdn.net/v/t1.15752-9/73375501_549861849107396_3021151331118219264_n.png?_nc_cat=103&_nc_oc=AQkuqY91wF4SjUH-plJLDFxleXDrdMos-aPElrdIgVaM8qGomtnB23cV-noRE-fWJ1_iF6aa161FBynLLDRVWvnt&_nc_ht=scontent.fakl5-1.fna&oh=b37dc1a7b02e18f7e68a82ce2d1df659&oe=5E56585F)
 
 ## Predeployment Stage:
 ### Oct 28, 2019
