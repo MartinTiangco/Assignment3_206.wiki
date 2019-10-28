@@ -17,7 +17,7 @@ Designed the Home Screen and the Add Audio Screen
 Finalise (Home)/(Add Audio)/(Image Selection) Screen layout
 
 ### Oct 4, 2019
-Designing special features:\n
+Designing special features:\
 Quiz, theme selection and help functionality
 
 ### Oct 13, 2019 
@@ -35,7 +35,7 @@ Discussing the ways of listing creations in the application,
 and decide to use TableView for more detailed presentation.
 
 ### Sep 30, 2019
-Creating initial workflow process
+Creating initial workflow process\
 Deciding on the file structure for storing Creations/Videos/Images/Texts
 
 ### Oct 4, 2019
